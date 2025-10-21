@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="quote-box">
+    <p class="quote">“{{ quote }}”</p>
+    <form method="get" action="/">
+        <button type="submit">Get Another Quote</button>
+    </form>
+</div>
+{% endblock %}
